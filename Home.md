@@ -9,9 +9,9 @@
 `self.l[1]` <br/>
 
 ## Functions:
-`__add__`
-`__sub__`
-`__neg__`
-`__mul__`
-`__truediv__`
+`__add__`<br/>
+`__sub__`<br/>
+`__neg__`<br/>
+`__mul__`<br/>
+`__truediv__`<br/>
 
