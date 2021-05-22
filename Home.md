@@ -9,9 +9,14 @@
 `self.l[1]` <br/>
 
 ## Functions:
-`__add__`<br/>
-`__sub__`<br/>
-`__neg__`<br/>
-`__mul__`<br/>
-`__truediv__`<br/>
+### Addition (dodawanie)
+>`__add__`<br/>
+### Substraction (odejmowanie)
+>`__sub__`<br/>
+### Negative (przeciwieństwo)
+>`__neg__`<br/>
+### Multiplication (mnożenie)
+>`__mul__`<br/>
+### Dividing (dzielenie)
+>`__truediv__`<br/>
 
